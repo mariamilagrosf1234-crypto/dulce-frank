@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Autora – Ritmo y Movimiento</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div class="logo"><a href="index.html">RITMO<span>&</span>MOVIMIENTO</a></div>
+      <ul class="nav-links">
+        <li><a href="index.html#batallas">Batallas</a></li>
+        <li><a href="index.html#mapa">Mapa</a></li>
+        <li><a href="index.html#bailarines">Bailarines</a></li>
+        <li><a href="index.html#empezar">Cómo Empezar</a></li>
+        <li><a href="autora.html" class="nav-activo">Autora</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="autora-hero">
+    <div class="container">
+      <p class="eyebrow">El proyecto</p>
+      <h1>AUTORA</h1>
+    </div>
+  </section>
+
+  <section class="section section-autora-detalle">
+    <div class="container">
+
+      <div class="autora-wrapper">
+
+        <div class="autora-foto-col">
+          <div class="autora-foto-placeholder">
+            <!-- La foto tiene que estar en una carpeta img/ con ese nombre exacto -->
+            <img src="img/foto-autora.jpg" alt="Foto de Dulce María Frank" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+            <div class="autora-foto-fallback">
+              <span>Tu foto acá</span>
+              <p>Guardá tu imagen como<br><code>img/foto-autora.jpg</code></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="autora-info-col">
+          <h2>DULCE MARÍA FRANK</h2>
+          <span class="perfil-tag">Estudiante de Periodismo · UBP</span>
+
+          <p>Soy periodista en formación con especial interés en cultura urbana, identidades juveniles y comunicación digital. Este proyecto nació de mi vínculo con la escena de las batallas de baile en Córdoba, que vengo siguiendo desde hace varios años como observadora, entrevistadora y fan.</p>
+
+          <p>La información de este sitio surge de entrevistas realizadas a bailarines y profesores de la escena local, de la asistencia y observación directa en batallas y eventos en plazas y espacios culturales de la ciudad, y del seguimiento de contenidos en redes sociales vinculados a la cultura urbana cordobesa.</p>
+
+          <p>El objetivo del proyecto es visibilizar esta práctica cultural, acercarla a nuevos públicos y fortalecer la conexión entre quienes ya forman parte de la comunidad urbana local.</p>
+
+          <ul class="autora-datos">
+            <li><strong>Carrera:</strong> Periodismo</li>
+            <li><strong>Universidad:</strong> Universidad Blas Pascal · Córdoba</li>
+            <li><strong>Materia:</strong> Diseño Multimedia I · 2026</li>
+            <li><strong>Docente:</strong> Prof. Lucas Contreras</li>
+            <li><strong>Contacto:</strong> dulcefrankbarros16@gmail.com</li>
+            <li><strong>Instagram:</strong> @dulcefrank14</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="fuentes-bloque">
+        <h3>FUENTES</h3>
+        <div class="fuentes-grid">
+          <div class="fuente-item">
+            <span class="fuente-num">01</span>
+            <div>
+              <h4>Entrevistas directas</h4>
+              <p>Entrevistas realizadas a bailarines y profesores de danza urbana en Córdoba. Relevantes porque permiten conocer experiencias, necesidades y problemáticas reales de quienes participan activamente en la escena.</p>
+            </div>
+          </div>
+          <div class="fuente-item">
+            <span class="fuente-num">02</span>
+            <div>
+              <h4>Observación de campo</h4>
+              <p>Asistencia y observación de batallas y eventos de baile urbano en plazas y espacios culturales de Córdoba. Fundamental para comprender cómo funcionan las competencias y qué dinámicas se generan.</p>
+            </div>
+          </div>
+          <div class="fuente-item">
+            <span class="fuente-num">03</span>
+            <div>
+              <h4>Redes sociales</h4>
+              <p>Contenidos publicados en Instagram y TikTok sobre hip hop, freestyle y breaking. Son los principales espacios de difusión, organización y consumo de contenido relacionado con la cultura urbana juvenil.</p>
+            </div>
+          </div>
+          <div class="fuente-item">
+            <span class="fuente-num">04</span>
+            <div>
+              <h4>Videos y registros audiovisuales</h4>
+              <p>Videos de batallas y competencias en YouTube. Útiles para analizar estilos de baile, dinámicas de competencia y formas de presentación audiovisual dentro de la cultura urbana.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-logo"><a href="index.html">RITMO<span>&</span>MOVIMIENTO</a></div>
+      <p>Un proyecto sobre la escena de batallas de baile urbano en Córdoba Capital.</p>
+      <p class="footer-credits">Diseño Multimedia I · UBP · 2026</p>
+    </div>
+  </footer>
+
+</body>
+</html>
